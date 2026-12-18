@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/starhub48/codesnipers/refs/heads/main/code"))()
